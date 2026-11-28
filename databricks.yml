@@ -39,5 +39,5 @@ targets:
       catalog: workspace
       schema: prod
     permissions:
-      - user_name: vamshi.it2024@gmail.com
+      - user_name: vamshisiri222@gmail.com
         level: CAN_MANAGE
